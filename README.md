@@ -23,7 +23,7 @@ Hardcoding your application to a single LLM provider guarantees downtime when th
 git clone https://github.com/anahad/llm-cost-router.git
 cd llm-cost-router
 pip install -r requirements.txt
-python examples/basic_routing.py
+PYTHONPATH=. python examples/basic_routing.py
 ```
 
 ## 💻 Example Usage
